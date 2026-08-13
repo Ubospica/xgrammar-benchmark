@@ -1,0 +1,41 @@
+{
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "age": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "active": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "name",
+      "active"
+    ],
+    "additionalProperties": false
+  },
+  "valid": [
+    {
+      "name": "Ada",
+      "age": 37,
+      "active": true
+    }
+  ],
+  "invalid": [
+    {
+      "name": "",
+      "active": true
+    },
+    {
+      "name": "Ada",
+      "extra": 1,
+      "active": true
+    }
+  ]
+}
