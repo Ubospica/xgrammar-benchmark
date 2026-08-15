@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "tokenizers": {
+    "gpt-oss": {
+      "repository": "openai/gpt-oss-20b",
+      "revision": "6cee5e81ee83917806bbde320786a8fb61efebee"
+    },
+    "kimi-k3": {
+      "repository": "moonshotai/Kimi-K3",
+      "revision": "9f62e4e9fffbd0a83ddd60e1c209d828994b3569",
+      "requires_trust_remote_code": true
+    },
+    "deepseek-v4-pro": {
+      "repository": "deepseek-ai/DeepSeek-V4-Pro",
+      "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1"
+    }
+  }
+}

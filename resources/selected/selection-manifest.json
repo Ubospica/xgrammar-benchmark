@@ -1,0 +1,164 @@
+{
+  "seed": 42,
+  "small_json": [
+    {
+      "name": "BFCL_parallel_140.json",
+      "schema_bytes": 311
+    },
+    {
+      "name": "Github_easy---o7387.json",
+      "schema_bytes": 721
+    },
+    {
+      "name": "Github_easy---o76479.json",
+      "schema_bytes": 358
+    },
+    {
+      "name": "Github_easy---o8450.json",
+      "schema_bytes": 260
+    },
+    {
+      "name": "Github_easy---o90233.json",
+      "schema_bytes": 858
+    },
+    {
+      "name": "Github_easy---o9774.json",
+      "schema_bytes": 572
+    },
+    {
+      "name": "Github_hard---o13152.json",
+      "schema_bytes": 15211
+    },
+    {
+      "name": "Github_hard---o89194.json",
+      "schema_bytes": 8122
+    },
+    {
+      "name": "Github_hard---o9823.json",
+      "schema_bytes": 2767
+    },
+    {
+      "name": "Github_medium---o73996.json",
+      "schema_bytes": 1045
+    },
+    {
+      "name": "Github_trivial---o27825.json",
+      "schema_bytes": 18
+    },
+    {
+      "name": "Glaiveai2K---calculate_area_20ae4323.json",
+      "schema_bytes": 533
+    },
+    {
+      "name": "Glaiveai2K---generate_invoice_41116a93.json",
+      "schema_bytes": 577
+    },
+    {
+      "name": "Glaiveai2K---generate_invoice_80aa1035.json",
+      "schema_bytes": 418
+    },
+    {
+      "name": "Glaiveai2K---schedule_meeting_f2f6068a.json",
+      "schema_bytes": 448
+    },
+    {
+      "name": "JME_66.json",
+      "schema_bytes": 628
+    },
+    {
+      "name": "JME_90.json",
+      "schema_bytes": 488
+    },
+    {
+      "name": "JsonSchemaStore---strings.json",
+      "schema_bytes": 6753
+    },
+    {
+      "name": "Kubernetes---kb_1157_Normalized.json",
+      "schema_bytes": 3901
+    },
+    {
+      "name": "Kubernetes---kb_193_Normalized.json",
+      "schema_bytes": 1285
+    },
+    {
+      "name": "Kubernetes---kb_851_Normalized.json",
+      "schema_bytes": 16345
+    },
+    {
+      "name": "Snowplow---sp_337_Normalized.json",
+      "schema_bytes": 1612
+    },
+    {
+      "name": "Snowplow---sp_361_Normalized.json",
+      "schema_bytes": 2063
+    },
+    {
+      "name": "Synthesized---draft2019_09_valid_oneOf_id25_subschema1_not_2.json",
+      "schema_bytes": 162
+    }
+  ],
+  "large_json": [
+    {
+      "name": "Github_ultra---o6343.json",
+      "schema_bytes": 73561
+    },
+    {
+      "name": "JsonSchemaStore---cargo.json",
+      "schema_bytes": 107825
+    },
+    {
+      "name": "JsonSchemaStore---renovate-schema.json",
+      "schema_bytes": 65807
+    },
+    {
+      "name": "JsonSchemaStore---transcend-yml-schema-v4.json",
+      "schema_bytes": 241552
+    },
+    {
+      "name": "Kubernetes---kb_483_Normalized.json",
+      "schema_bytes": 153308
+    },
+    {
+      "name": "Kubernetes---kb_490_Normalized.json",
+      "schema_bytes": 145879
+    }
+  ],
+  "small_functions": [
+    102,
+    108,
+    122,
+    130,
+    356,
+    383,
+    419,
+    456,
+    571,
+    814,
+    895,
+    902,
+    914,
+    952,
+    1003,
+    1126,
+    1718,
+    1728,
+    2069,
+    2232,
+    2233,
+    2298,
+    2418,
+    2465,
+    2619,
+    2661,
+    2771,
+    2872,
+    2932,
+    3016,
+    3033,
+    3037
+  ],
+  "small_function_warmup": 0,
+  "large_function_pool_size": 3412,
+  "large_function_count": 400
+}
