@@ -2,6 +2,8 @@
 
 ## Performance benchmark summary
 
+**Headline result:** On heavier constrained-generation tasks where llguidance requires roughly 262–352 ms, xgrammar completes the same constraint processing in approximately 109–124 ms. This is a consistent **2.40–2.84x speedup** across GPT-OSS, Kimi K3, and DeepSeek V4 Pro tokenizers.
+
 xgrammar and llguidance were compared on six constrained-generation workloads using three production-scale tokenizers: GPT-OSS, Kimi K3, and DeepSeek V4 Pro.
 
 In this benchmark, **xgrammar was faster in all 162 measured aggregate comparisons** across compilation, token-mask generation, and constraint-processing end-to-end time. The 162 comparisons cover all 18 workload/tokenizer configurations at mean, P50, and P90.
