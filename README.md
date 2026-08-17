@@ -14,7 +14,7 @@ It measures XGrammar and llguidance on six workloads with each of three tokenize
 
 The completed xgrammar 0.2.6rc2 vs. llguidance 1.8.0 run, including mean/P50/P90 results, is
 documented in
-[`benchmark-results-gpt-oss-kimi-k3-deepseek-v4-pro.md`](benchmark-results-gpt-oss-kimi-k3-deepseek-v4-pro.md).
+[`results.md`](results.md).
 
 For each engine/workload/tokenizer combination, the JSON result reports `mean`, `p50`, and `p90`
 for:
