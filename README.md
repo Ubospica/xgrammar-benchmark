@@ -12,8 +12,8 @@ It measures XGrammar and llguidance on six workloads with each of three tokenize
 - `tool-dataset`: all 3,412 frozen tool definitions
 - `schema-dataset`: the frozen 1,020-schema corpus
 
-The completed GPT-OSS/Kimi K3/DeepSeek V4 Pro run, including mean/P50/P90 results and
-long-tail analysis, is documented in
+The completed xgrammar 0.2.6rc2 vs. llguidance 1.8.0 run, including mean/P50/P90 results, is
+documented in
 [`benchmark-results-gpt-oss-kimi-k3-deepseek-v4-pro.md`](benchmark-results-gpt-oss-kimi-k3-deepseek-v4-pro.md).
 
 For each engine/workload/tokenizer combination, the JSON result reports `mean`, `p50`, and `p90`
@@ -34,8 +34,8 @@ Use an environment containing the XGrammar wheel to evaluate plus the dependenci
 Modal image in `benchmark.py`.
 
 ```bash
-cd /home/yixind/xgrammar/tmp/2026-08-10-enhance-speed-1/standalone-benchmark
-python benchmark.py --rounds 3 --threads 32
+cd /path/to/xgrammar-benchmark
+python benchmark.py --rounds 3 --threads 16
 ```
 
 Fast smoke test:
@@ -54,9 +54,9 @@ require an exact XGrammar wheel, supplied with
 `XGRAMMAR_BENCH_WHEEL` when Modal builds the image:
 
 ```bash
-cd /home/yixind/xgrammar/tmp/2026-08-10-enhance-speed-1/standalone-benchmark
+cd /path/to/xgrammar-benchmark
 XGRAMMAR_BENCH_WHEEL=/absolute/path/to/xgrammar.whl \
-  modal run benchmark.py --rounds 3 --threads 32
+  modal run benchmark.py --rounds 3 --threads 16
 ```
 
 The compact result is written under `results/`. The full result, including per-record samples, is
@@ -84,7 +84,7 @@ stored in the `xgrammar-standalone-benchmark` Modal Volume; the command prints i
 
 The benchmark is optimization-agnostic: it only uses public runtime APIs and never checks a commit,
 patch name, or internal optimization. It is intentionally not an old-version compatibility layer.
-It targets the current XGrammar 0.2.5 API used by this task; any wheel with that API can be selected,
+It targets the XGrammar 0.2.6rc2 API used by this comparison; any wheel with that API can be selected,
 and its exact native-library hash is recorded. A future API-breaking release may require a small
 adapter update. Dynamic/eager compilation and cache on/off are explicit benchmark configuration,
 so results must only be compared when those switches and the recorded hardware/resources match.
